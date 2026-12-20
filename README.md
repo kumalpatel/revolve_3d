@@ -39,4 +39,4 @@ n = [ -G'(t) ]
 
 
 ## Demo
-![test](https://i.gyazo.com/ec7c1e394cc967d4731392dff82f067f.gif)
+![Revolve 3D demo](demo.gif)
